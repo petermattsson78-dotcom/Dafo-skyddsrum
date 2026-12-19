@@ -10,12 +10,12 @@ Bygger på besiktningsprotokollet i Skyddsrumsspecialistens Sk16-app.
 3. Öppna adressen i mobilen och välj "Lägg till på hemskärmen".
 
 ## Filer
-- `index.html` – startsidan med Dafo-listen
-- `app.js` – appen (logga, färger, avsändare och typsnitt i PDF är bytta)
+- `index.html`, `start.js` – framsidan: sök i skyddsrumsregistret, fyll i skyddsrumsnr, adress och uppdrag. Uppgifterna följer med in i protokollet.
+- `protokoll/` – besiktningsprotokollet (`app.js`, `kontroller.js`, `hem.js`, `sw.js`)
 - `fonts.js` – typsnittet Open Sans (SIL Open Font License) för appen och PDF:en
-- `kontroller.js`, `hem.js` – sparade kontroller, foto och låsta utrymmen
 - `preview.js`, `pdf.worker.js` – förhandsgranskning av PDF
-- `sw.js` – offlinestöd. Höj `CACHE`-versionen vid varje uppdatering.
-- `logo.jpg`, `icon-192.png`, `icon-512.png`, `manifest.webmanifest`
+- `skyddsrum-register.json` – MCF:s öppna skyddsrumsregister (kopia)
+- `sw.js` och `protokoll/sw.js` – offlinestöd. Höj `CACHE`-versionen vid varje uppdatering.
+- `logo.jpg`, ikoner, `manifest.webmanifest`
 
 Data sparas lokalt i telefonen under egna nycklar (`dafo-sk16-…`), skilt från Sk16-app.
