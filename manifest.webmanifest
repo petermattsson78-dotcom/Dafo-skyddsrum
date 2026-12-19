@@ -1,0 +1,16 @@
+{
+  "name": "Dafo – Besiktningsprotokoll SK 16",
+  "short_name": "Dafo SK16",
+  "description": "Besiktningsprotokoll för skyddsrum enligt SK 16",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141414",
+  "theme_color": "#141414",
+  "lang": "sv",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
